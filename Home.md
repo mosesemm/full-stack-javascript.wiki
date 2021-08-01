@@ -1,6 +1,16 @@
 Welcome to the buildsomething wiki!
 
-Javascript full stack step by step
+Javascript full stack step by step, using TODO app.
+Eventual tech stack
+* node js
+* express js
+* angular js
+* react js
+* vue js
+* jquery
+* knockout js
+* backbone js
+
 Lessons
 * Vanila_js
 * Vanila_js with bootstrap
