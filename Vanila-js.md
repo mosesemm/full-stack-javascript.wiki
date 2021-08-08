@@ -3,4 +3,5 @@
 Features
 * Add task
 * Display task from some list
+* Edit task
 #### branch to end the exercise: _vanilajs_end_ 
