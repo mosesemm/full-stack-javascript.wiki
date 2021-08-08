@@ -11,5 +11,5 @@ Eventual tech stack
 
 Lessons
 * [Vanilla js](https://github.com/mosesemm/full-stack-javascript/wiki/Vanilla-js)
-* Vanilla_js with bootstrap
+* [Vanilla_js-with-bootstrap](https://github.com/mosesemm/full-stack-javascript/wiki/Vanilla_js-with-bootstrap)
 * Vanilla_js with bundling capability
