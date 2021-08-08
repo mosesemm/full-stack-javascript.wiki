@@ -4,4 +4,6 @@ Features
 * Add task
 * Display task from some list
 * Edit/View task
+* Allow marking of tasks as done when editing
+* If tasks are completed/done mark them when displaying on list
 #### branch to end the exercise: _vanillajs_end_ 
