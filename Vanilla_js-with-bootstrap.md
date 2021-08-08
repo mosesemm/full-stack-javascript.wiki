@@ -9,3 +9,4 @@ Features
 #### branch to end the exercise: _vanillajs_bootstrap_end_ 
 
 Example implementation:
+![Screen shot of opening the app](https://github.com/mosesemm/full-stack-javascript/blob/vanillajs_bootstrap_end/screenshot/example1.png)
