@@ -12,6 +12,6 @@ Eventual tech stack
 * backbone js
 
 Lessons
-* Vanila_js
+* [Vanila js](https://github.com/mosesemm/full-stack-javascript/wiki/Vanilla-js)
 * Vanila_js with bootstrap
 * Vanila_js with bundling capability
