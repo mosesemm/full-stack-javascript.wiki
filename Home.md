@@ -1,5 +1,3 @@
-Welcome to the buildsomething wiki!
-
 Javascript full stack step by step, using TODO app.
 Eventual tech stack
 * node js
