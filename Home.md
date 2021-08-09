@@ -9,6 +9,10 @@
 * knockout js
 * backbone js
 
+### Assumptions
+* Any IDE should work. I am using Visual Studio code. Jetbrains IDE are quite great, so if you have subscription can use Intellij Idea/Webstorm.
+* Some git client installed, if not can get more installation details [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
 ### Approaches:
 1. You can check out begin/start branch for each lessons and look at features to be build and try build the features and when struggling look at the end/finished branch for ideas.
 #### Steps to quickly get started:
