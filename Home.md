@@ -11,6 +11,13 @@
 
 ### Approaches:
 1. You can check out begin/start branch for each lessons and look at features to be build and try build the features and when struggling look at the end/finished branch for ideas.
+#### Steps to quickly get started:
+* To clone repository:
+`git clone https://github.com/mosesemm/full-stack-javascript.git`
+* To checkout begin branch:
+`git checkout origin/vanillajs_begin -b vanillajs_name_solution`
+
+If you need review, you can push newly created branch and create pull request against any of the target end branch.
 
 
 ### Lessons
