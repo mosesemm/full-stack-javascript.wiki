@@ -2,6 +2,8 @@
 ### Eventual tech stack
 * node js
 * express js
+* nest js
+* next js
 * angular js
 * react js
 * vue js
