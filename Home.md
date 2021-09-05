@@ -31,3 +31,4 @@ If you need review, you can push newly created branch and create pull request ag
 * [Vanilla_js-with-bootstrap](https://github.com/mosesemm/full-stack-javascript/wiki/Vanilla_js-with-bootstrap)
 * [Vanilla js with bundling capability](https://github.com/mosesemm/full-stack-javascript/wiki/vanilla-js-with-bundling-capability)
 * Using knockout js
+* Using jquery
