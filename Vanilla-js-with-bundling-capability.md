@@ -13,6 +13,9 @@ _Will also be using this branch to explore some of the non functional features t
 * Continuous Integration (CI), started some CI using github actions to build pipelines (for now just building and testing, will deploy later)
 #### branch to end the exercise: _vanillajs_withbundling_end_ 
 
+### Assumptions
+* node version 12+ installed
+
 ### Sources for further/more detailed reading
 * [Webpack - Getting started, Asset management, output management](https://webpack.js.org/guides/getting-started/)
 * [Jest](https://jestjs.io/docs/getting-started)
